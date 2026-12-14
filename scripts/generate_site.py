@@ -235,10 +235,10 @@ def write_about() -> None:
         <h3 class="software-group-title" data-i18n="about.software.ai">Генеративные ИИ</h3>
         <p class="software-group-lead" data-i18n="about.ai.lead">Сервисы и модели для генерации изображений, а также среды для работы с ними:</p>
         <ul class="software-list software-ai">
-          <li data-i18n="about.ai.midjourney">Midjourney — генерация изображений по текстовому описанию</li>
-          <li data-i18n="about.ai.sd">Stable Diffusion — открытая модель для генерации изображений</li>
-          <li data-i18n="about.ai.nanobanana">Nano Banana — модель с редактированием изображений</li>
-          <li data-i18n="about.ai.krea">Krea — сервис для генерации и обработки изображений</li>
+          <li>Midjourney</li>
+          <li>Stable Diffusion</li>
+          <li>Nano Banana</li>
+          <li>Krea</li>
           <li data-i18n="about.ai.comfyui">ComfyUI — среда (интерфейс) для сборки и запуска моделей</li>
         </ul>
         <p data-i18n="about.open">Открыта к интересным проектам.</p>
