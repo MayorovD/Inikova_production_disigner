@@ -233,7 +233,6 @@ def write_about() -> None:
           <li>Toon Boom Harmony</li>
         </ul>
         <h3 class="software-group-title" data-i18n="about.software.ai">Генеративные ИИ</h3>
-        <p class="software-group-lead" data-i18n="about.ai.lead">Сервисы и модели для генерации изображений, а также среды для работы с ними:</p>
         <ul class="software-list software-ai">
           <li>Midjourney</li>
           <li>Stable Diffusion</li>

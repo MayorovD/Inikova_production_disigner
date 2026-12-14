@@ -507,13 +507,6 @@ table.credits th {
   color: rgb(90, 100, 130);
 }
 
-.software-group-lead {
-  margin: 0 0 10px;
-  font-size: 15px;
-  line-height: 1.5;
-  color: var(--muted);
-}
-
 .software-list.software-ai li {
   display: list-item;
   margin-bottom: 2px;
