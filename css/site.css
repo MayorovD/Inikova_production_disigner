@@ -489,6 +489,17 @@ table.credits th {
   line-height: 1.6;
 }
 
+.software-group-title {
+  margin: 22px 0 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-heading);
+  font-weight: normal;
+  font-size: 17px;
+  letter-spacing: 0.04em;
+  color: rgb(90, 100, 130);
+}
+
 .about-contact {
   margin-top: 24px;
   padding-top: 18px;
