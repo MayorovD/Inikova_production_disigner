@@ -238,7 +238,7 @@ def write_about() -> None:
           <li>Stable Diffusion</li>
           <li>Nano Banana</li>
           <li>Krea</li>
-          <li>ComfyUI</li>
+          <li>ComfyUI (интерфейс)</li>
         </ul>
         <p data-i18n="about.open">Открыта к интересным проектам.</p>
       </div>
