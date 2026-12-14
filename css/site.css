@@ -489,6 +489,13 @@ table.credits th {
   line-height: 1.6;
 }
 
+.software-intro {
+  font-size: 16px;
+  line-height: 1.55;
+  margin: 0 0 14px;
+  color: rgb(90, 100, 130);
+}
+
 .software-group-title {
   margin: 22px 0 8px;
   padding-top: 14px;
@@ -498,6 +505,18 @@ table.credits th {
   font-size: 17px;
   letter-spacing: 0.04em;
   color: rgb(90, 100, 130);
+}
+
+.software-group-lead {
+  margin: 0 0 10px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.software-list.software-ai li {
+  display: list-item;
+  margin-bottom: 2px;
 }
 
 .about-contact {
